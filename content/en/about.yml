@@ -1,27 +1,25 @@
-title: About Me
-description: AI engineer and Python backend developer from Belgrade. A bit about my journey, my approach to work, and my education.
+title: About me
+description: What I do and where I studied.
 content: |
-  Hi, I'm Andrey Osipov – an AI engineer and Python backend developer from Belgrade.
-
-  I've been coding since 2021. Along the way I've worked at RUTUBE, the Innovation Center «Safe Transport», and PSK SOFT LLC, and I've also delivered several commercial fullstack projects on my own.
+  I'm Andrey Osipov and I live in Belgrade. I've been coding since 2021: I worked at RUTUBE, the Innovation Center «Safe Transport» and PSK SOFT LLC, and built several commercial projects on my own.
 
   ### What I do
 
-  I build **LLM features for production**: a Claude API support assistant with read-only tools over live databases that resolves up to 40% of user issues, AI agents on the Anthropic SDK and a PyTorch photo deduplication service.
+  Over the past year, more and more LLM work. For ZanityVPN I set up a support assistant on the Claude API: it has read-only access to the panel and the service databases and resolves up to 40% of issues without me. I write agents with the Anthropic SDK, and at the Innovation Center I built a PyTorch photo deduplication service.
 
-  My engineering base is **Python backend**: Django/DRF, FastAPI, PostgreSQL, Redis, Celery, Docker. I'm comfortable working with high-load systems: optimizing ORM queries, introducing caching, setting up monitoring with Prometheus/Grafana, and building CI/CD pipelines.
+  My base is backend: Django/DRF, FastAPI, PostgreSQL, Redis, Celery, Docker. I've done a lot of performance work, for example cutting endpoint p95 at RUTUBE from 1.1s to 92ms at ~16,000 RPS.
 
-  On the frontend I work with **Nuxt (Vue)** – enough to build commercial websites entirely on my own, from architecture to deployment.
+  On the frontend I use Nuxt (Vue). It's enough to build commercial websites on my own.
 
   ### Education
 
-  I'm studying at **MEPHI (National Research Nuclear University)**, majoring in Information Security (master's, 2025–2027). I completed my bachelor's degree there in 2025. I also trained at **School 21 by Sber** (2022).
+  I'm doing a master's in Information Security at MEPHI (National Research Nuclear University), 2025–2027, and finished my bachelor's there in 2025. In 2022 I studied at School 21 by Sber.
 
-  Security isn't just my field of study – it's a genuine interest: I follow the industry and understand threats at the code level.
+  Security interests me beyond my studies too. It came in handy at RUTUBE, where I closed OWASP Top 10 vulnerabilities and updated vulnerable dependencies.
 
   ### Outside of work
 
-  I keep up with new technologies across the Python and JavaScript ecosystems. I contribute to open source. And every now and then I dig into an interesting CVE.
+  I've run my own VPN since 2022. It started with WireGuard, then AmneziaWG and Xray with my own config bot, and since April 2026 it's ZanityVPN on Remnawave. Now and then I dig into a fresh CVE.
 
   If you'd like to discuss a project or just chat, reach out on [Telegram](https://t.me/haku4130) or by [email](mailto:a.osipov.code@gmail.com).
 images:

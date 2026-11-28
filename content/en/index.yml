@@ -2,7 +2,7 @@ seo:
   title: 'Andrey Osipov – AI Engineer & Python Backend Developer'
   description: 'Portfolio of Andrey Osipov – an AI engineer and Python backend developer based in Belgrade. Production LLM agents on the Claude API, FastAPI, Django, PostgreSQL and high-load systems.'
 title: "Hi, I'm Andrey Osipov – AI Engineer & Python Backend Developer"
-description: "I build LLM agents and reliable backend services for production.\n3+ years of commercial experience with Python, FastAPI, Django and PostgreSQL."
+description: "I build LLM agents and backend services for production.\n3+ years of commercial experience with Python, FastAPI, Django and PostgreSQL."
 hero:
   links:
     - label: 'My projects'
@@ -12,8 +12,8 @@ hero:
 about:
   title: 'About me'
   description: |
-    AI engineer with a Python backend base and 3+ years of commercial experience. I built a Claude API support assistant that resolves up to 40% of user issues, AI agents on the Anthropic SDK and a PyTorch photo deduplication service. On the backend side I specialize in Django/DRF and FastAPI, work with high-load systems, optimize queries and set up CI/CD.
-    On the side, I build full-cycle commercial websites – from architecture to deployment – with Nuxt and FastAPI.
+    AI engineer with a Python backend base and 3+ years of commercial experience. For ZanityVPN I built a support assistant on the Claude API that resolves up to 40% of user issues on its own. At the Innovation Center «Safe Transport» I wrote a PyTorch photo deduplication service. On the backend I mostly use Django/DRF and FastAPI, have tuned APIs running at ~16,000 RPS and set up CI/CD.
+    I also build commercial websites end to end with Nuxt and FastAPI.
 experience:
   title: Work experience
   items:
@@ -21,12 +21,12 @@ experience:
       date: '09.2025 – 10.2026'
       summary: 'Services for Moscow transport-security systems: main service on Flask, newer services on FastAPI. Sensitive data under NDA.'
       details:
-        - 'Designed and shipped an aggregated data model over a multi-terabyte MongoDB store (8.6B records), consolidated data from dozens of collections, cut time to retrieve a full object summary from 3.2s to 87ms and reduced database load by 37%.'
+        - 'Built an aggregated data model over a multi-terabyte MongoDB store (8.6B records) from dozens of collections: a full object summary now takes 87ms instead of 3.2s, and database load dropped by 37%.'
         - 'Built a neural-network photo deduplication service (FastAPI, PyTorch): MobileNetV3 embeddings for similarity search, a YOLO11 detector for a stricter threshold on photos with vehicles, CNN detection of placeholder images and grouping via graph connected components. Reaches up to 97% accuracy on up to 10,000 photos a day, explains every match (reason, matched photo, similarity score) and is covered by 122 tests.'
         - 'Built from scratch a Git-style state-versioning system for the core service (change commits, state diffs, stable versions and a history graph) in about two weeks with Claude Code as a coding agent, made regressions between releases traceable and sped up acceptance testing 1.7x.'
         - 'Migrated inherited Flask services, including the deduplication service, to async FastAPI without breaking API contracts; on legacy services cut p95 latency from 480ms to 85ms and raised throughput from 450 to 720 RPS.'
-        - 'Introduced centralized error monitoring (Sentry) and uptime alerting to Telegram across my services, plus health checks with hang detection and deploys with automatic rollback for the deduplication service; cut mean time to detect incidents from 4 hours to 5 minutes and eliminated silent failures.'
-        - 'Set up OAuth 2.0 via Authentik and JWT authentication for my services and applied input validation, access control and dependency review to services handling sensitive data, which let them pass external security audits.'
+        - 'Introduced centralized error monitoring (Sentry) and uptime alerting to Telegram across my services, plus health checks with hang detection and deploys with automatic rollback for the deduplication service; time to detect incidents went from 4 hours to 5 minutes.'
+        - 'Set up OAuth 2.0 via Authentik and JWT authentication for my services and added input validation, access control and dependency checks. The services handling sensitive data passed external security audits.'
       stack:
         [
           'Python',
@@ -54,13 +54,13 @@ experience:
         color: '#7c3aed'
     - position: 'Python Developer'
       date: '09.2024 – 08.2025'
-      summary: 'Leading Russian video platform. Django (DRF) monolith plus aiohttp, FastAPI and Go microservices communicating over Kafka, heavy processing offloaded to Celery; team of 13 engineers; owned my services end to end – from development and code review to running them in production on Kubernetes.'
+      summary: 'Leading Russian video platform. Django (DRF) monolith plus aiohttp, FastAPI and Go microservices communicating over Kafka, heavy processing offloaded to Celery; team of 13 engineers; I owned my services: development, code review and running them on Kubernetes.'
       details:
         - 'Optimized 10+ high-load API endpoints using Prometheus and Grafana data: reworked ORM queries (select_related/prefetch, indexes), added Redis caching and rate limiting and cut p95 latency from 1.1s to 92ms at ~16,000 RPS.'
-        - 'Rewrote heavy SQL queries using Django CTEs and window functions, cut their execution time from 12 minutes to 8 seconds and removed critical load from PostgreSQL.'
-        - 'Moved 200+ tests to pytest with parallelized CI/CD runs via pytest-xdist, raised coverage from 42% to 78% and significantly sped up the pipeline.'
-        - 'Migrated API docs to OpenAPI 3.0, replaced django-rest-swagger with drf-spectacular, documented 157 endpoints and delivered clear API contracts to neighboring teams.'
-        - 'Ran a security audit of the services, closed OWASP Top 10 vulnerabilities, updated insecure dependencies and tightened access policies.'
+        - 'Rewrote heavy SQL queries with CTEs and window functions: 8 seconds instead of 12 minutes.'
+        - 'Moved 200+ tests to pytest with parallel CI runs via pytest-xdist and raised coverage from 42% to 78%.'
+        - 'Moved API docs to OpenAPI 3.0 (drf-spectacular instead of django-rest-swagger) and documented 157 endpoints for neighboring teams.'
+        - 'Ran a security audit of the services: closed OWASP Top 10 vulnerabilities, updated vulnerable dependencies, cut back access rights.'
         - 'Unified Dockerfiles for two services and adopted the uv package manager, cutting CI image builds from 8.5 to 2 minutes; deployed and operated services on Kubernetes via Rancher: rollouts, pod management and incident investigation inside pods.'
       stack:
         [
@@ -93,9 +93,9 @@ experience:
       summary: 'Backend development of corporate web services on Python/Django with PostgreSQL: server-side logic, integrations and production infrastructure.'
       details:
         - 'Built and shipped the backend of 4 corporate web projects on Python/Django (DRF) with PostgreSQL, implementing domain models, business logic and admin panels.'
-        - 'Implemented server-side handling of client requests with validation, PostgreSQL storage and instant notifications and cut business response time from 2 hours to 90 seconds.'
+        - 'Built intake of client requests with validation and notifications: the business now replies in 90 seconds instead of 2 hours.'
         - 'Integrated payment systems, web analytics and email delivery.'
-        - 'Ran initial performance optimization: added caching, reworked indexes and SQL queries and sped up page response from 1.8s to 400ms.'
+        - 'Added caching and reworked indexes and SQL queries: pages respond in 400ms instead of 1.8s.'
       stack: ['Python', 'Django', 'DRF', 'PostgreSQL', 'Nginx', 'Docker']
       company:
         name: PSK SOFT LLC
@@ -104,7 +104,7 @@ experience:
         color: '#64748b'
 education:
   title: Education
-  description: Learning and growing in information security and software development.
+  description: A degree in information security.
   items:
     - date: '2021 – 2025'
       degree: "Bachelor's, Information Security"
@@ -118,7 +118,7 @@ education:
       logo: '/logos/school21.png'
 stack:
   title: Tech stack
-  description: The tools I work with every day.
+  description: What I have used in production and in my own projects.
   items:
     - name: Python
       icon: 'i-simple-icons-python'
@@ -210,41 +210,41 @@ testimonials:
         src: 'https://ui-avatars.com/api/?name=DS&size=80&background=065f46&color=6ee7b7'
 projects:
   title: Projects
-  description: Commercial projects – from architecture and backend to frontend and deployment.
+  description: Sites and services I have built for clients and for myself.
 faq:
   title: Frequently asked questions
-  description: A bit about how I work, what I think about technology, and how to work with me.
+  description: Answers to the questions I get asked most.
   categories:
     - title: Approach to work
       questions:
         - label: What does "good code" mean to you?
           content: |
-            Code that another person – or myself – can understand painlessly six months later. To me, readability beats cleverness, explicit beats implicit, and tests are part of the job, not a "later." At RUTUBE I migrated more than 200 tests to pytest with parallelized runs in CI, so the pipeline wouldn't turn into a bottleneck. And documentation: I updated and documented 150+ endpoints in OpenAPI 3.0, because an API without clear docs is an API that's awkward for neighboring teams to use.
+            Code that someone else, or I myself, can read without pain six months later. I value readability over cleverness and write tests right away. At RUTUBE I moved more than 200 tests to pytest with parallel runs in CI so the pipeline wouldn't drag. I also documented 150+ endpoints in OpenAPI 3.0 there, so neighboring teams didn't have to read our code.
         - label: Does your information security background help you?
           content: |
-            Yes, and it's one of the things that sets me apart as a backend developer. I'm studying Information Security at MEPHI, and it shapes how I write code: I think about injections, insecure dependencies and validation at the design stage, not once an incident has already hit. At RUTUBE I closed real vulnerabilities – from SQL injections to insecure libraries. Security isn't a separate checkbox for me, it's part of doing development properly.
+            Yes. I'm studying Information Security at MEPHI, so I think about injections and validation while designing. At RUTUBE I closed real vulnerabilities, including SQL injections and vulnerable libraries.
         - label: Do you use AI in your development work?
           content: |
-            Actively – as a tool, not a replacement for thinking. AI is great at speeding up routine work: boilerplate, tests, making sense of unfamiliar code, first drafts of documentation. But architectural decisions, reviews and responsibility for the outcome stay with me. I keep up with the evolution of AI tooling and know how to fit it into a workflow so it actually saves time rather than piling up technical debt.
+            Every day. Claude Code is my main coding agent: at the Innovation Center «Safe Transport» I used it to build a state-versioning system for the core service in about two weeks. Architecture and review stay with me.
     - title: Technology
       questions:
         - label: Django or FastAPI – which do you choose?
           content: |
-            It depends on the task. I reach for Django/DRF when I need a fast start with an admin panel, an ORM and a ready-made ecosystem – for example, products with a lot of CRUD and business logic. FastAPI – when async, speed and lightweight microservices with a clear API contract matter. At RUTUBE, by the way, both coexisted: a Django monolith and microservices on aiohttp/FastAPI. You pick the tool for the task, not the other way around.
+            I pick Django/DRF when I need a quick start with an admin panel and an ORM, say for a product with lots of CRUD. FastAPI when I need async or a small service with a clear API contract. RUTUBE had both: a Django monolith and microservices on aiohttp/FastAPI.
         - label: You're a backend developer, but you also do frontend. How come?
           content: |
-            My main specialization is AI engineering on a Python backend, and that's where I want to grow. But I can cover the full cycle: I built several commercial projects (ters.gallery, ZanityVPN and others) entirely on my own – the architecture, the backend on FastAPI/Django, the frontend on Nuxt, and deployment. For a business that's convenient: one person instead of three. For me it's an understanding of how the whole system works, not just my half of it.
+            I want to grow in AI engineering on a Python backend. But I built ters.gallery and several small business sites entirely on my own: Django backend, Nuxt frontend, deployment. It's simpler for the client, and it helps me see the whole system.
         - label: Do you have experience with high-load systems?
           content: |
-            Yes. At RUTUBE – optimizing heavily loaded API endpoints, caching, queues on RabbitMQ and Kafka, background tasks on Celery. At the Innovation Center «Safe Transport» I worked with systems holding terabytes of data in MongoDB: here it's essential to think about indexes, volumes and the cost of every query. Infrastructure-wise – Docker, Kubernetes, Nginx, CI/CD on GitHub Actions and GitLab CI.
+            Yes. At RUTUBE I sped up API endpoints running at ~16,000 RPS, with Kafka between services and Celery for heavy jobs. At the Innovation Center «Safe Transport» I worked with a MongoDB store of 8.6B records and RabbitMQ, where you have to count the cost of every query. Infrastructure: Docker, Kubernetes, Nginx, CI/CD on GitHub Actions and GitLab CI.
     - title: Collaboration
       questions:
         - label: Are you open to job offers?
           content: |
-            Yes, I'm considering AI engineering and Python backend positions – especially where there are challenging problems, LLM products and room to grow. I'm looking for fully remote work worldwide. Reach out on Telegram [@haku4130](https://t.me/haku4130) or by email at a.osipov.code@gmail.com – my resume is [on hh.ru](https://hh.ru/resume/c7218ed5ff0f69ec950039ed1f4a7233554461).
+            Yes, I'm considering AI engineering and Python backend positions, LLM products most of all. I'm looking for fully remote work worldwide. Reach out on Telegram [@haku4130](https://t.me/haku4130) or by email at a.osipov.code@gmail.com, my resume is [on hh.ru](https://hh.ru/resume/c7218ed5ff0f69ec950039ed1f4a7233554461).
         - label: Do you take on website development projects?
           content: |
-            Yes. I build turnkey commercial websites and web applications – from architecture design to deployment and support. Stack: Nuxt (Vue) on the frontend, FastAPI/Django + PostgreSQL on the backend, all in Docker. I can take a project on end to end or join an existing team on the backend.
+            Yes. I build websites and web apps end to end, including deployment and support. Stack: Nuxt (Vue) on the frontend, FastAPI/Django + PostgreSQL on the backend, all in Docker. I can take a project on end to end or join an existing team on the backend.
         - label: How can I get in touch with you?
           content: |
             The easiest way is Telegram: [@haku4130](https://t.me/haku4130). You can also email me at a.osipov.code@gmail.com. I usually reply within the day.

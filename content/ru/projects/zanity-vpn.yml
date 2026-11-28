@@ -1,6 +1,6 @@
-title: ZanityVPN – Сервис продажи VPN
-description: Собственный VPN-сервис – от идеи до продакшена. Личный кабинет для управления подпиской, Telegram-бот для покупки и продления, автоматическая выдача конфигов. Полный цикл – архитектура, бэкенд, фронтенд, инфраструктура.
+title: 'ZanityVPN: мой VPN-сервис'
+description: 'Работает с апреля 2026 года на панели Remnawave. Telegram-бот и личный кабинет сделаны на форках открытого Bedolaga, в них 180+ моих коммитов: оплата, управление подпиской, докупки. Ассистент поддержки на Claude API с read-only доступом к панели и базам сам закрывает до 40% обращений.'
 image: /projects/zanity-vpn.jpg
 url: 'https://zanityvpn.com'
-tags: ['FastAPI', 'Nuxt', 'Telegram Bot', 'Docker', 'PostgreSQL']
+tags: ['Claude API', 'FastAPI', 'Nuxt', 'Telegram Bot', 'Docker', 'PostgreSQL']
 date: '2026'

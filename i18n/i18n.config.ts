@@ -39,7 +39,7 @@ export default defineI18nConfig(() => ({
         unavailable: 'Not available at the moment'
       },
       projects: {
-        view: 'View Project',
+        view: 'View project',
         all: 'All projects'
       },
       experience: {

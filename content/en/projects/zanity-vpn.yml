@@ -1,6 +1,6 @@
-title: ZanityVPN – VPN sales service
-description: My own VPN service – from idea to production. A personal dashboard for managing subscriptions, a Telegram bot for purchasing and renewals, and automatic config delivery. The full cycle – architecture, backend, frontend, infrastructure.
+title: 'ZanityVPN: my VPN service'
+description: 'Running since April 2026 on the Remnawave panel. The Telegram bot and the user dashboard are forks of the open-source Bedolaga with 180+ of my commits: payments, subscription management, add-ons. A support assistant on the Claude API with read-only access to the panel and databases resolves up to 40% of issues on its own.'
 image: /projects/zanity-vpn.jpg
 url: 'https://zanityvpn.com'
-tags: ['FastAPI', 'Nuxt', 'Telegram Bot', 'Docker', 'PostgreSQL']
+tags: ['Claude API', 'FastAPI', 'Nuxt', 'Telegram Bot', 'Docker', 'PostgreSQL']
 date: '2026'
